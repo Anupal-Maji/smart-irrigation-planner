@@ -30,7 +30,7 @@ A menu-driven irrigation planner in Python with SQLite.
 
 Requires Python 3. No extra packages.
 
-
+📄 Full project report: [REPORT.md](REPORT.md)
 
 \## Team
 
